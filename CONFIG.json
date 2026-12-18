@@ -1,0 +1,16 @@
+{
+  "peak_K": 2.0,
+  "ramp_s": 120.0,
+  "hold_s": 140.0,
+  "cool_s": 190.0,
+  "tail_s": 800.0,
+  "line_rate_hz": 0.4,
+  "scan_lines": 128,
+  "pixels_per_line": 256,
+  "width_um": 10.0,
+  "height_um": 10.0,
+  "noise_scale": 1.0,
+  "filter_s": 2.0,
+  "seed": 7,
+  "output": "results"
+}

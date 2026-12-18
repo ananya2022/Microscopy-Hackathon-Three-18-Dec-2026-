@@ -1,0 +1,124 @@
+{
+  "status": "synthetic simulation; not experimentally calibrated or validated",
+  "seed": 7,
+  "dt_s": 0.1,
+  "programme_s": 450.0,
+  "relaxation_tail_s": 800.0,
+  "final_state_K": [
+    0.039877115724227974,
+    0.05051887753342029,
+    0.04350227769857011
+  ],
+  "final_abs_drift_nm": [
+    0.7095385471927739,
+    0.28917120537096236,
+    1.5900710757068477
+  ],
+  "sensor_channels": 4,
+  "sensor_sigma_K": 0.02,
+  "sensor_matrix_rank": 3,
+  "sensor_matrix_condition_number": 2.145522446449988,
+  "state_noise_sd_K": [
+    0.01617215080125281,
+    0.019611613513818404,
+    0.03253092782817386
+  ],
+  "approx_drift_noise_sd_nm": [
+    0.3209595309107927,
+    0.19111345161515111,
+    0.4039387326964536
+  ],
+  "scan_duration_s": 320.0,
+  "line_time_s": 2.5,
+  "feature_shifts": [
+    {
+      "feature": 1,
+      "true_x_um": 2.2,
+      "true_y_um": 2.4,
+      "visit_time_s": 75.546875,
+      "apparent_shift_x_nm": 6.162497814602371,
+      "apparent_shift_y_nm": -2.6231326927739578,
+      "height_channel_z_nm": 5.574472115998991,
+      "shift_x_px": 0.15775994405382068,
+      "shift_y_px": -0.03357609846750666
+    },
+    {
+      "feature": 2,
+      "true_x_um": 5.1,
+      "true_y_um": 6.0,
+      "visit_time_s": 191.26953125,
+      "apparent_shift_x_nm": 17.688548199039527,
+      "apparent_shift_y_nm": -7.5843280863473215,
+      "height_channel_z_nm": 23.38318684661274,
+      "shift_x_px": 0.4528268338954119,
+      "shift_y_px": -0.09707939950524572
+    },
+    {
+      "feature": 3,
+      "true_x_um": 7.8,
+      "true_y_um": 3.5,
+      "visit_time_s": 111.943359375,
+      "apparent_shift_x_nm": 11.183468468810236,
+      "apparent_shift_y_nm": -4.7911290460050076,
+      "height_channel_z_nm": 11.427336537102391,
+      "shift_x_px": 0.286296792801542,
+      "shift_y_px": -0.0613264517888641
+    },
+    {
+      "feature": 4,
+      "true_x_um": 8.1,
+      "true_y_um": 8.0,
+      "visit_time_s": 257.021484375,
+      "apparent_shift_x_nm": 20.147644297262236,
+      "apparent_shift_y_nm": -8.539409989879324,
+      "height_channel_z_nm": 29.98132422400554,
+      "shift_x_px": 0.5157796940099132,
+      "shift_y_px": -0.10930444787045535
+    }
+  ],
+  "parameters": {
+    "C_J_per_K": [
+      18.0,
+      42.0,
+      9.0
+    ],
+    "G_W_per_K": [
+      0.22,
+      0.12,
+      0.12,
+      0.08,
+      0.05
+    ],
+    "B_nm_per_K": [
+      [
+        5.0,
+        13.0,
+        -4.0
+      ],
+      [
+        -2.0,
+        -7.0,
+        3.0
+      ],
+      [
+        3.0,
+        20.0,
+        9.0
+      ]
+    ],
+    "tau_memory_s": 140.0,
+    "controller": "PI: kp=0.9, ki=0.015; integral clipped to \u00b130; heater power clipped to [0, 0.9] W"
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "limitations": [
+    "All plant parameters, sensors, and specimen are illustrative synthetic values.",
+    "The filtered estimate is an illustrative low-pass least-squares reconstruction, not a calibrated observer.",
+    "Noise band propagates instantaneous sensor noise through the linear observation and displacement maps; it excludes parameter uncertainty.",
+    "Three-node lumped thermal model and one linear relaxation state; no rate-independent hysteresis.",
+    "Z drift is added to the synthetic height channel; real AFM feedback response is not modelled."
+  ]
+}
